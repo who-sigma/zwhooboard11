@@ -1,0 +1,15 @@
+name: ZwhooBoard
+version: 1.1.0
+main: dev.zwho.zwhooboard.ZwhooBoard
+api-version: '1.21'
+description: Purple gradient sidebar with rank, money, kills and deaths
+softdepend: [PlaceholderAPI, Vault, LuckPerms, Essentials]
+commands:
+  zwhooboard:
+    description: ZwhooBoard main command
+    usage: /zwhooboard <reload|toggle>
+    aliases: [zb, zboard]
+permissions:
+  zwhooboard.admin:
+    description: Allows /zwhooboard reload
+    default: op

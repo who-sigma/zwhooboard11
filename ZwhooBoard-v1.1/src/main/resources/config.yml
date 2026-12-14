@@ -1,0 +1,38 @@
+# ZwhooBoard config. Edit, save, then run /zb reload (no restart needed).
+# Colors use MiniMessage: <#c084fc>, <gradient:#a855f7:#6d28d9>text</gradient>, <bold>, <gray> ...
+# Built-in placeholders: {rank} {money} {kills} {deaths} {kdr} {online} {max} {player} {ip}
+# {money} is read straight from EssentialsX (no PlaceholderAPI needed).
+# PlaceholderAPI placeholders like %something_here% still work if you have PlaceholderAPI.
+# Max 15 lines.
+
+server-address: "zwhoo.aternos.me"
+
+# Refresh speed in ticks (20 = 1 second)
+update-ticks: 20
+
+# Money shown as 1.2K / 3.4M / 5B so the board stays narrow. false = full number
+compact-money: true
+
+# Worlds where the board is hidden
+disabled-worlds: []
+
+# Rank = the FIRST permission the player has, in this order: "permission|Name shown"
+# Examples: LuckPerms groups use group.<name>. For PlayerKits you can use its kit
+# permissions, e.g. "playerkits.kit.vip|VIP" (check your kit's permission in PlayerKits).
+# Operators match every permission, so they show the first rank in the list.
+ranks:
+  - "group.owner|Owner"
+  - "group.admin|Admin"
+  - "group.mod|Mod"
+  - "group.vip|VIP"
+default-rank: "Member"
+
+title: "<gradient:#e9d5ff:#a855f7:#7c3aed><bold>ZWHOO</bold></gradient>"
+
+lines:
+  - "<gradient:#a855f7:#6d28d9><strikethrough>              </strikethrough></gradient>"
+  - "<#c084fc>♛ <#e9d5ff>{rank}"
+  - "<#c084fc>✦ <#e9d5ff>${money}"
+  - "<#c084fc>⚔ <#e9d5ff>{kills} <dark_gray>| <#c084fc>☠ <#e9d5ff>{deaths}"
+  - "<gradient:#c084fc:#7c3aed>{ip}</gradient>"
+  - "<gradient:#a855f7:#6d28d9><strikethrough>              </strikethrough></gradient><reset>"
